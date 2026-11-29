@@ -1,8 +1,8 @@
 class AniTupi < Formula
   desc "Assista anime e leia mangá direto do terminal sem anúncios"
   homepage "https://github.com/levyvix/ani-tupi"
-  url "https://github.com/levyvix/ani-tupi/archive/refs/tags/v2.20.2.tar.gz"
-  sha256 "4df8c291d4db6a36cd13e9d6a361a621ab779f34c77ecd56e0feadee03f75f9e"
+  url "https://github.com/levyvix/ani-tupi/archive/refs/tags/v2.20.3.tar.gz"
+  sha256 "1453592e52b764739d77d32a8da57122c17a6467c7fe17d977d2e0fa3d54408a"
   license "GPL-3.0-only"
   head "https://github.com/levyvix/ani-tupi.git", branch: "master"
 
